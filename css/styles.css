@@ -562,13 +562,6 @@ button {
 
 .about-aside { font-weight: 300; font-style: italic; color: var(--muted-foreground) !important; }
 
-.about-focus {
-  clear: both;
-  margin-top: 1.5rem;
-  padding-top: 1.5rem;
-  border-top: 1px solid var(--border);
-}
-
 /* ---------- Timeline ---------- */
 .timeline {
   list-style: none;
@@ -630,6 +623,11 @@ button {
 }
 
 /* ---------- Pestañas ---------- */
+.projects-lead {
+  max-width: 36rem;
+  margin-bottom: 1.25rem;
+}
+
 .tabs {
   display: flex;
   gap: 1.5rem;
